@@ -14,6 +14,7 @@
 | id          | integer   | primary key, not null |
 | name        | string    | not null, unique      |
 | description | text      | not null              |
+| user_id     | integer   | foreign key, not null |
 | type_id     | integer   | foreign key, not null |
 
 ## `cave types`
